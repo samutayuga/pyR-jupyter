@@ -7,7 +7,7 @@ The notebook uses a normal **Python** kernel. [rpy2](https://rpy2.github.io/) em
 | File | Purpose |
 |---|---|
 | `sample-plotter.ipynb` | Working example: pandas DataFrame plotted with ggplot2 |
-| `sales_data.csv` | Sample data, written by the notebook |
+| `sequence_metrics.csv` | Sample gene and protein data, read by the notebook |
 | `.vscode/settings.json` | Points VS Code at the `pyr` environment |
 | `pyrefly.toml` | Type-checker configuration |
 
@@ -84,7 +84,7 @@ R.version.string
 
 ```python
 import pandas as pd
-df = pd.read_csv("sales_data.csv")
+df = pd.read_csv("sequence_metrics.csv")
 ```
 
 ### 4. Plot it in R
@@ -95,7 +95,7 @@ df = pd.read_csv("sales_data.csv")
 %%R -i df -w 700 -h 420 --units px
 library(ggplot2)
 
-ggplot(df, aes(x = units_sold, y = revenue, color = product)) +
+ggplot(df, aes(x = seq_length_bp, y = protein_mw_kda, color = folding_state)) +
   geom_point(size = 3) +
   theme_minimal()
 ```
@@ -106,7 +106,7 @@ ggplot(df, aes(x = units_sold, y = revenue, color = product)) +
 
 ```r
 %%R -i df -o summary_df
-summary_df <- aggregate(revenue ~ product, data = df, FUN = sum)
+summary_df <- aggregate(protein_mw_kda ~ folding_state, data = df, FUN = mean)
 ```
 
 ```python

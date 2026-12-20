@@ -1,0 +1,13 @@
+gene_id,organism,seq_length_bp,gc_content_pct,protein_mw_kda,instability_index,folding_state
+GENE_001,E_coli,1250,51.2,45.8,32.1,Native
+GENE_002,E_coli,890,48.5,33.2,46.8,Misfolded
+GENE_003,E_coli,2100,53.4,78.4,28.5,Native
+GENE_004,H_sapiens,3400,58.9,124.6,52.3,Misfolded
+GENE_005,H_sapiens,1560,61.2,57.1,35.0,Native
+GENE_006,H_sapiens,2750,44.8,101.2,49.1,Misfolded
+GENE_007,S_cerevisiae,980,38.4,36.0,29.8,Native
+GENE_008,S_cerevisiae,1840,40.1,67.5,41.5,Misfolded
+GENE_009,S_cerevisiae,1420,39.2,52.3,31.2,Native
+GENE_010,M_musculus,2900,56.7,106.8,37.4,Native
+GENE_011,M_musculus,1120,54.1,41.0,55.6,Misfolded
+GENE_012,M_musculus,2340,59.5,86.2,33.9,Native
