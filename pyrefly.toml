@@ -1,0 +1,6 @@
+# Type checking in the editor (Antigravity or VS Code with the Pyrefly extension) against this kit's
+# environment, tgpyo3, which bash setup.sh creates. Before setup.sh has run, Pyrefly falls back to another Python.
+python-interpreter-path = "pyr/bin/python"
+# Only this folder's own files, not the environment.
+project-includes = ["*.py", "*.ipynb"]
+project-excludes = ["pyr/**"]

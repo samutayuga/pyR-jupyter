@@ -1,0 +1,6 @@
+# Python virtual environment (recreate it with the README steps)
+pyr/
+
+# R session files
+.RData
+.Rhistory
